@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>male.ryn | Toko Gelang</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4efe9;
+}
+
+header {
+    background-color: #2f2f2f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #1f1f1f;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #2f2f2f;
+}
+
+button {
+    background-color: #2f2f2f;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2f2f2f;
+    color: white;
+    margin-top: 40px;
+    font-size: 14px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>male.ryn</h1>
+    <p>Handmade Bracelet • Simple • Affordable</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Produk</a>
+    <a href="#">Tentang</a>
+    <a href="#">Kontak</a>
+</nav>
+
+<section class="hero">
+    <h2>Koleksi Gelang Terbaru</h2>
+    <p>Temukan gelang handmade favoritmu ✨</p>
+</section>
+
+<section class="products">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250" alt="Gelang Manik">
+        <h3>Gelang Manik</h3>
+        <p class="price">Rp15.000</p>
+        <button>Beli Sekarang</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/250" alt="Gelang Kepang">
+        <h3>Gelang Kepang</h3>
+        <p class="price">Rp10.000</p>
+        <button>Beli Sekarang</button>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 male.ryn | All Rights Reserved
+</footer>
+
+</body>
+</html>
